@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Juliusz Krajewski – Multilingual Software Engineering Student specializing in Web Development and Embedded Systems. CV & portfolio.">
+    <meta property="og:title" content="Juliusz Krajewski – CV">
+    <meta property="og:description" content="Software Engineering Student | Web Dev & Embedded Systems">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://st1738846573.splsites.nl/main.php#hero">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+    <title>Juliusz Krajewski – CV</title>
+    <link rel="stylesheet" href="cv-style.css">
+    <script src="i18n.js"></script>
+</head>
+
+<body>
+
+    <!-- Language Toggle Switch -->
+    <div class="lang-toggle-wrapper">
+        <label class="lang-switch" aria-label="Switch language">
+            <span class="lang-switch__label lang-switch__label--active" data-i18n="lang.label">EN</span>
+            <div class="lang-switch__toggle">
+                <input type="checkbox" id="langToggle" aria-label="Toggle English / Dutch">
+                <div class="lang-switch__slider"></div>
+            </div>
+            <span class="lang-switch__label">NL</span>
+        </label>
+    </div>
+
+    <div class="cv-container">
+
+        <!-- ==============================
+             LEFT COLUMN
+             ============================== -->
+        <aside class="left-column" aria-label="Personal details">
+
+            <div class="profile-photo">
+                <img src="assets/me.jpg" alt="Portrait of Juliusz Krajewski">
+            </div>
+
+            <!-- Personal Info -->
+            <div class="section">
+                <h3 data-i18n="personal.title">Personal Info</h3>
+                <p><strong>Location:</strong> <span data-i18n="personal.location">Helmond, Netherlands</span></p>
+                <p><strong>Email:</strong><br><span data-i18n="personal.email">juliuszkrajewski2009@gmail.com</span></p>
+                <p>
+                    <a class="contact-link" href="https://github.com/ShadowPL618" aria-label="GitHub profile" target="_blank" rel="noopener">
+                        <span class="icon" aria-hidden="true">🐙</span> GitHub
+                    </a>
+                </p>
+                <p>
+                    <a class="contact-link" href="https://www.linkedin.com/in/juliusz-krajewski-12a225389/" aria-label="LinkedIn profile" target="_blank" rel="noopener">
+                        <span class="icon" aria-hidden="true">🔗</span> LinkedIn
+                    </a>
+                </p>
+                <p>
+                    <a class="contact-link" href="https://st1738846573.splsites.nl/main.php#hero" aria-label="Portfolio website" target="_blank" rel="noopener">
+                        <span class="icon" aria-hidden="true">🌐</span> Portfolio
+                    </a>
+                </p>
+            </div>
+
+            <!-- Languages with Proficiency Bars -->
+            <div class="section">
+                <h3 data-i18n="languages.title">Languages</h3>
+                <div class="language-item">
+                    <div class="language-header">
+                        <span class="language-name">Polish</span>
+                        <span class="language-percent">100%</span>
+                    </div>
+                    <div class="language-bar-bg">
+                        <div class="language-bar-fill" style="width: 100%;"></div>
+                    </div>
+                </div>
+                <div class="language-item">
+                    <div class="language-header">
+                        <span class="language-name">Dutch</span>
+                        <span class="language-percent">80%</span>
+                    </div>
+                    <div class="language-bar-bg">
+                        <div class="language-bar-fill" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="language-item">
+                    <div class="language-header">
+                        <span class="language-name">English</span>
+                        <span class="language-percent">85%</span>
+                    </div>
+                    <div class="language-bar-bg">
+                        <div class="language-bar-fill" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="language-item">
+                    <div class="language-header">
+                        <span class="language-name">Italian</span>
+                        <span class="language-percent">10%</span>
+                    </div>
+                    <div class="language-bar-bg">
+                        <div class="language-bar-fill" style="width: 10%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education & Accreditations -->
+            <div class="section">
+                <h3 data-i18n="education.title">Education & Accreditations</h3>
+                <ul>
+                    <li data-i18n="education.item1"><strong>Software Engineering</strong> – Ter AA, Helmond <em>(2025–2028)</em></li>
+                    <li data-i18n="education.item2">Tech Makers Certificate – <em>2025</em></li>
+                    <li data-i18n="education.item3">Helmond DigiDebat – <em>2025</em></li>
+                    <li data-i18n="education.item4">Drone Team Co‑Pilot / 3D Designer / EBSY Engineer – <em>2026</em></li>
+                    <li data-i18n="education.item5">Energy Challenges – <em>2026</em></li>
+                </ul>
+            </div>
+
+            <!-- Key Highlights -->
+            <div class="section">
+                <h3 data-i18n="highlights.title">Key Highlights</h3>
+                <ul>
+                    <li data-i18n="highlights.item1">Stadstuin Volunteer</li>
+                </ul>
+            </div>
+
+        </aside>
+
+        <!-- ==============================
+             RIGHT COLUMN (MAIN CONTENT)
+             ============================== -->
+        <main class="right-column" id="main-content">
+
+            <!-- Download PDF Button -->
+            <div class="download-btn-wrapper">
+                <button class="btn-pdf" aria-label="Download CV as PDF" onclick="window.print()">
+                    <span aria-hidden="true">📄</span> <span data-i18n="download.btn">Download / Print PDF</span>
+                </button>
+            </div>
+
+            <!-- Summary -->
+            <section class="block" aria-labelledby="summary-heading">
+                <h2 id="summary-heading" data-i18n="summary.title">Summary</h2>
+                <p data-i18n="summary.content">
+                    Multilingual Software Engineering Student with a focus on Web Development and Embedded Systems. I have a proven track record in technical problem‑solving through high‑stakes competitions and community‑driven projects. Passionate about building functional, user‑centric applications and optimising hardware‑software integration.
+                    
+                    On a personal note, I pride myself on being a punctual and focused professional who thrives in collaborative team environments. I bring a creative approach to technical challenges and maintain a disciplined, results-oriented work ethic.
+                </p>
+            </section>
+
+            <!-- Technical Skills -->
+            <section class="block" aria-labelledby="skills-heading">
+                <h2 id="skills-heading" data-i18n="skills.title">Technical Skills</h2>
+                <ul class="skill-tags" aria-label="Programming languages">
+                    <li class="tag tag--lang" data-i18n="skill.php">PHP</li>
+                    <li class="tag tag--lang" data-i18n="skill.csharp">C#</li>
+                    <li class="tag tag--lang" data-i18n="skill.html">HTML</li>
+                    <li class="tag tag--lang" data-i18n="skill.css">CSS</li>
+                    <li class="tag tag--lang" data-i18n="skill.mysql">MySQL</li>
+                    <li class="tag tag--lang" data-i18n="skill.js">JavaScript</li>
+                    <li class="tag tag--lang" data-i18n="skill.python">Python</li>
+                    <li class="tag tag--lang" data-i18n="skill.cpp">C++</li>
+                </ul>
+                <ul class="skill-tags" aria-label="Frameworks and tools">
+                    <li class="tag tag--tool" data-i18n="skill.git">Git</li>
+                    <li class="tag tag--tool" data-i18n="skill.github">GitHub</li>
+                    <li class="tag tag--tool" data-i18n="skill.mysqlwb">MySQL Workbench</li>
+                    <li class="tag tag--tool" data-i18n="skill.fusion360">Fusion 360</li>
+                    <li class="tag tag--tool" data-i18n="skill.vscode">VS Code</li>
+                </ul>
+                <ul class="skill-tags" aria-label="Soft skills">
+                    <li class="tag tag--soft" data-i18n="skills.communication">Communication</li>
+                    <li class="tag tag--soft" data-i18n="skills.teamwork">Team Collaboration</li>
+                    <li class="tag tag--soft" data-i18n="skills.problem_solving">Problem‑Solving</li>
+                </ul>
+            </section>
+
+            <!-- Projects -->
+            <section class="block" aria-labelledby="projects-heading">
+                <h2 id="projects-heading" data-i18n="projects.title">Projects</h2>
+
+                <!-- Web Development -->
+                <details class="project-group">
+                    <summary class="project-group-summary" data-i18n="projects.wede">🟦 Web Development (WEDE)</summary>
+
+                    <div class="project-item">
+                        <p data-i18n="projects.calculator"><strong>Calculator++</strong> — Advanced calculator with converter, projects, and forms. Combines front‑end design (HTML/CSS) with server‑side PHP logic for multi‑function mathematical operations.</p>
+                        <div class="project-tags">
+                            <ul class="skill-tags" aria-label="Technologies used">
+                                <li class="tag tag--lang" data-i18n="projects.tech.php">PHP</li>
+                                <li class="tag tag--lang" data-i18n="projects.tech.html">HTML</li>
+                                <li class="tag tag--lang" data-i18n="projects.tech.css">CSS</li>
+                            </ul>
+                        </div>
+                        <a class="project-link" href="https://github.com/ShadowPL618/Calculator-" target="_blank" rel="noopener" aria-label="Calculator++ GitHub repository">
+                            <span aria-hidden="true">🐙</span> <span data-i18n="projects.view_github">View on GitHub</span>
+                        </a>
+                    </div>
+
+                    <div class="project-item">
+                        <p data-i18n="projects.gameworld"><strong>GameWorld</strong> — Full‑stack e‑commerce gaming platform built with PHP, MySQL, and CSS. Features a dynamic database for games, registration system, and admin tools with multiple product categories.</p>
+                        <div class="project-tags">
+                            <ul class="skill-tags" aria-label="Technologies used">
+                                <li class="tag tag--lang" data-i18n="projects.tech.php">PHP</li>
+                                <li class="tag tag--lang" data-i18n="projects.tech.mysql">MySQL</li>
+                                <li class="tag tag--lang">HTML/CSS</li>
+                                <li class="tag tag--lang" data-i18n="projects.tech.js">JavaScript</li>
+                            </ul>
+                        </div>
+                        <a class="project-link" href="https://github.com/ShadowPL618/GameWorld" target="_blank" rel="noopener" aria-label="GameWorld GitHub repository">
+                            <span aria-hidden="true">🐙</span> <span data-i18n="projects.view_github">View on GitHub</span>
+                        </a>
+                    </div>
+
+                    <div class="project-item">
+                        <p data-i18n="projects.radiogaga"><strong>RadioGaga</strong> — A professional music information portal with database‑driven navigation, multiple content pages, CRUD operations, and responsive design using CSS FlexBox.</p>
+                        <div class="project-tags">
+                            <ul class="skill-tags" aria-label="Technologies used">
+                                <li class="tag tag--lang" data-i18n="projects.tech.php">PHP</li>
+                                <li class="tag tag--lang" data-i18n="projects.tech.mysql">MySQL</li>
+                                <li class="tag tag--lang">HTML/CSS</li>
+                                <li class="tag tag--lang" data-i18n="projects.tech.js">JavaScript</li>
+                            </ul>
+                        </div>
+                        <a class="project-link" href="https://github.com/ShadowPL618/Radio-Gaga" target="_blank" rel="noopener" aria-label="RadioGaga GitHub repository">
+                            <span aria-hidden="true">🐙</span> <span data-i18n="projects.view_github">View on GitHub</span>
+                        </a>
+                    </div>
+                </details>
+
+                <!-- Embedded Systems -->
+                <details class="project-group">
+                    <summary class="project-group-summary" data-i18n="projects.ebsy">🟩 Embedded Systems (EBSY)</summary>
+
+                    <div class="project-item">
+                        <p data-i18n="projects.ev_charging"><strong>EV Charging System</strong> — Developed logic for a variable charging system, integrating hardware sensors with software control loops to optimise power delivery and user safety. Designed for the <a href="https://www.battpulse.com/" target="_blank" rel="noopener">BattPulse</a> SolarSync EV Charger platform.</p>
+                        <div class="project-tags">
+                            <ul class="skill-tags" aria-label="Technologies used">
+                                <li class="tag tag--lang" data-i18n="projects.tech.cpp">C++</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.arduino">Arduino</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.sensor">Sensor Integration</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.control">Control Loops</li>
+                            </ul>
+                        </div>
+                        <a class="private-link" href="https://www.battpulse.com/product/solarsync-ev-charger/" target="_blank" rel="noopener" aria-label="SolarSync EV Charger product page">
+                            <span data-i18n="projects.view_site">🔌 View Project Site</span>
+                        </a>
+                        <a class="private-link" data-i18n="projects.private_code">
+                            💼 Code Private / Professional Reference
+                        </a>
+                        <span class="collab-tag" data-i18n="projects.collab_tag">🤝 Collaborative Project</span>
+                    </div>
+
+                    <div class="project-item">
+                        <p data-i18n="projects.marine"><strong>Marine Electrification</strong> — Drafted comprehensive electrical schematics for a boat motor conversion, focusing on high-voltage power distribution and component integration.</p>
+                        <div class="project-tags">
+                            <ul class="skill-tags" aria-label="Technologies used">
+                                <li class="tag tag--lang" data-i18n="projects.tech.cpp">C++</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.arduino">Arduino</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.schematics">Electrical Schematics</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.power">Power Distribution</li>
+                            </ul>
+                        </div>
+                        <a class="private-link" data-i18n="projects.private_code">
+                            💼 Code Private / Professional Reference
+                        </a>
+                        <span class="collab-tag" data-i18n="projects.collab_tag">🤝 Collaborative Project</span>
+                    </div>
+
+                    <div class="project-item">
+                        <p data-i18n="projects.bms_tester"><strong>BMS Tester Project</strong> — Engineered a diagnostic tool to monitor cell voltages and thermal data, ensuring battery pack longevity and operational safety.</p>
+                        <div class="project-tags">
+                            <ul class="skill-tags" aria-label="Technologies used">
+                                <li class="tag tag--lang" data-i18n="projects.tech.cpp">C++</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.arduino">Arduino</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.bms">Battery Management</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.diagnostics">Diagnostics</li>
+                            </ul>
+                        </div>
+                        <a class="private-link" data-i18n="projects.private_code">
+                            💼 Code Private / Professional Reference
+                        </a>
+                        <span class="collab-tag" data-i18n="projects.collab_tag">🤝 Collaborative Project</span>
+                    </div>
+
+                    <div class="project-item">
+                        <p data-i18n="projects.can_rs485"><strong>Industrial Protocols (CAN/RS485)</strong> — Implemented robust data communication between microcontrollers using CAN bus and RS485, mirroring industry standards for automotive and industrial networking.</p>
+                        <div class="project-tags">
+                            <ul class="skill-tags" aria-label="Technologies used">
+                                <li class="tag tag--lang" data-i18n="projects.tech.cpp">C++</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.arduino">Arduino</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.can">CAN Bus</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.rs485">RS485</li>
+                            </ul>
+                        </div>
+                        <a class="private-link" data-i18n="projects.private_code">
+                            💼 Code Private / Professional Reference
+                        </a>
+                        <span class="collab-tag" data-i18n="projects.collab_tag">🤝 Collaborative Project</span>
+                    </div>
+
+                    <div class="project-item">
+                        <p data-i18n="projects.safe"><strong>Safe</strong> — Arduino‑based three‑digit passcode security system using digital I/O, tactile button inputs, LED feedback, sequence validation logic, and timed error‑handling animations.</p>
+                        <div class="project-tags">
+                            <ul class="skill-tags" aria-label="Technologies used">
+                                <li class="tag tag--lang" data-i18n="projects.tech.cpp">C++</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.arduino">Arduino</li>
+                            </ul>
+                        </div>
+                        <a class="project-link" href="https://github.com/ShadowPL618/Arduino-Safe" target="_blank" rel="noopener" aria-label="Safe GitHub repository">
+                            <span aria-hidden="true">🐙</span> <span data-i18n="projects.view_github">View on GitHub</span>
+                        </a>
+                    </div>
+
+                    <div class="project-item">
+                        <p data-i18n="projects.bike_lamp"><strong>Bike Lamp</strong> — Arduino‑based multi‑functional bike light system with four distinct modes (Off, On, Blinking, Wave) controlled through iterative button presses.</p>
+                        <div class="project-tags">
+                            <ul class="skill-tags" aria-label="Technologies used">
+                                <li class="tag tag--lang" data-i18n="projects.tech.cpp">C++</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.arduino">Arduino</li>
+                            </ul>
+                        </div>
+                        <a class="project-link" href="https://github.com/ShadowPL618/Bike-Lamp" target="_blank" rel="noopener" aria-label="Bike Lamp GitHub repository">
+                            <span aria-hidden="true">🐙</span> <span data-i18n="projects.view_github">View on GitHub</span>
+                        </a>
+                    </div>
+
+                    <div class="project-item">
+                        <p data-i18n="projects.lcd_controller"><strong>C‑Controler‑LCD‑I2C</strong> — Arduino UNO R4 WiFi project that reads joystick input, displays directional data on an I2C LCD, and streams movement commands over serial to a connected PC application.</p>
+                        <div class="project-tags">
+                            <ul class="skill-tags" aria-label="Technologies used">
+                                <li class="tag tag--lang" data-i18n="projects.tech.cpp">C++</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.arduino">Arduino</li>
+                            </ul>
+                        </div>
+                        <a class="project-link" href="https://github.com/ShadowPL618/C-Controler-LCD-I2C" target="_blank" rel="noopener" aria-label="C-Controler-LCD-I2C GitHub repository">
+                            <span aria-hidden="true">🐙</span> <span data-i18n="projects.view_github">View on GitHub</span>
+                        </a>
+                    </div>
+
+                </details>
+                <!-- Application Programming -->
+                <details class="project-group">
+                    <summary class="project-group-summary" data-i18n="projects.appr">🟧 Application Programming (APPR)</summary>
+
+                    <div class="project-item">
+                        <p data-i18n="projects.python_tools"><strong>Production-Ready Python Tools</strong> — Architected a Python-based GUI for internal tools, focusing on "boxing" the software for seamless deployment and end-user accessibility.</p>
+                        <div class="project-tags">
+                            <ul class="skill-tags" aria-label="Technologies used">
+                                <li class="tag tag--lang" data-i18n="projects.tech.python">Python</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.gui">GUI Development</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.deployment">Deployment</li>
+                            </ul>
+                        </div>
+                        <a class="private-link" data-i18n="projects.private_code">
+                            💼 Code Private / Professional Reference
+                        </a>
+                        <span class="collab-tag" data-i18n="projects.collab_tag">🤝 Collaborative Project</span>
+                    </div>
+
+                    <div class="project-item">
+                        <p data-i18n="projects.guess_number"><strong>Guess Number</strong> — Interactive Windows Forms (C#) game where players guess a randomly generated number with real‑time “temperature” feedback, sound effects, and progress tracking.</p>
+                        <div class="project-tags">
+                            <ul class="skill-tags" aria-label="Technologies used">
+                                <li class="tag tag--lang" data-i18n="skill.csharp">C#</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.dotnet">.NET</li>
+                            </ul>
+                        </div>
+                        <a class="project-link" href="https://github.com/ShadowPL618/C_Sharp_Mystery_NumberJkra" target="_blank" rel="noopener" aria-label="Guess Number GitHub repository">
+                            <span aria-hidden="true">🐙</span> <span data-i18n="projects.view_github">View on GitHub</span>
+                        </a>
+                    </div>
+
+                    <div class="project-item">
+                        <p data-i18n="projects.race"><strong>Race</strong> — C# Windows Forms derby racing simulation using OOP with class‑based racers, randomised speeds, hidden tab navigation, automated ranking, CSV persistence, and sound integration.</p>
+                        <div class="project-tags">
+                            <ul class="skill-tags" aria-label="Technologies used">
+                                <li class="tag tag--lang" data-i18n="skill.csharp">C#</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.dotnet">.NET</li>
+                            </ul>
+                        </div>
+                        <a class="project-link" href="https://github.com/ShadowPL618/Space-Race" target="_blank" rel="noopener" aria-label="Race GitHub repository">
+                            <span aria-hidden="true">🐙</span> <span data-i18n="projects.view_github">View on GitHub</span>
+                        </a>
+                    </div>
+
+                    <div class="project-item">
+                        <p data-i18n="projects.astroidinator"><strong>Astroidinator</strong> — Fallout‑themed side‑scrolling C# shooter with Arduino joystick controller support, featuring a lore slideshow, multiple enemy types, and a two‑round boss mechanic.</p>
+                        <div class="project-tags">
+                            <ul class="skill-tags" aria-label="Technologies used">
+                                <li class="tag tag--lang" data-i18n="skill.csharp">C#</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.dotnet">.NET</li>
+                                <li class="tag tag--tool" data-i18n="projects.tech.arduino">Arduino</li>
+                            </ul>
+                        </div>
+                        <a class="project-link" href="https://github.com/ShadowPL618/Operation-Sunburst-Defense" target="_blank" rel="noopener" aria-label="Astroidinator GitHub repository">
+                            <span aria-hidden="true">🐙</span> <span data-i18n="projects.view_github">View on GitHub</span>
+                        </a>
+                    </div>
+                </details>
+
+            </section>
+
+            <!-- Tech Talent Team -->
+            <section class="block" aria-labelledby="team-heading">
+                <h2 id="team-heading" data-i18n="team.title">Tech Talent Team</h2>
+                <p data-i18n="team.content">
+                    Embedded Systems Engineering for the Ter AA Drone Team. Designed autonomous systems, created
+                    3D‑printed parts, programmed robotic functions, and contributed to competition‑level challenges.
+                </p>
+            </section>
+
+            <!-- Hobbies & Interests -->
+            <section class="block" aria-labelledby="interests-heading">
+                <h2 id="interests-heading" data-i18n="interests.title">Interests</h2>
+                <ul class="skill-tags" aria-label="Hobbies and interests">
+                    <li class="tag" data-i18n="interests.item1">3D Design (Fusion 360)</li>
+                    <li class="tag" data-i18n="interests.item2">Drone Engineering</li>
+                    <li class="tag" data-i18n="interests.item3">Gaming</li>
+                    <li class="tag" data-i18n="interests.item4">Open‑Source</li>
+                </ul>
+            </section>
+
+            <!-- Quote -->
+            <section class="quote" aria-label="Inspirational quote">
+                <p data-i18n="quote.text">“I will find a way or make one.” — Hannibal Barca</p>
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- i18n Language Switching Script -->
+    <script>
+        (function() {
+            const STORAGE_KEY = 'cv_lang';
+            const DEFAULT_LANG = 'en';
+            let currentLang = localStorage.getItem(STORAGE_KEY) || DEFAULT_LANG;
+
+            // Track which keys have HTML content (using innerHTML vs textContent)
+            const htmlKeys = [
+                'education.item1', 'education.item2', 'education.item3', 'education.item4', 'education.item5',
+                'projects.calculator', 'projects.gameworld', 'projects.radiogaga',
+                'projects.ev_charging', 'projects.marine', 'projects.bms_tester',
+                'projects.can_rs485', 'projects.safe', 'projects.bike_lamp', 'projects.lcd_controller',
+                'projects.python_tools', 'projects.guess_number', 'projects.race', 'projects.astroidinator',
+                'summary.content'
+            ];
+
+            function translatePage(lang) {
+                if (!i18n[lang]) return;
+
+                const elements = document.querySelectorAll('[data-i18n]');
+                elements.forEach(el => {
+                    const key = el.getAttribute('data-i18n');
+                    const translation = i18n[lang][key];
+                    if (translation === undefined) return;
+
+                    if (htmlKeys.includes(key)) {
+                        el.innerHTML = translation;
+                    } else {
+                        el.textContent = translation;
+                    }
+                });
+
+                // Update the lang attribute on html
+                document.documentElement.lang = lang === 'nl' ? 'nl-NL' : 'en-GB';
+
+                // Update active label styling
+                const labels = document.querySelectorAll('.lang-switch__label');
+                labels.forEach(l => l.classList.remove('lang-switch__label--active'));
+                const activeLabel = document.querySelector('.lang-switch__label[data-i18n="lang.label"]');
+                if (activeLabel) activeLabel.classList.add('lang-switch__label--active');
+
+                // Update toggle checkbox state
+                const checkbox = document.getElementById('langToggle');
+                if (checkbox) checkbox.checked = (lang === 'nl');
+
+                // Persist
+                localStorage.setItem(STORAGE_KEY, lang);
+                currentLang = lang;
+            }
+
+            function switchLanguage() {
+                const newLang = currentLang === 'en' ? 'nl' : 'en';
+                translatePage(newLang);
+            }
+
+            // Initialize: set checkbox state and translate to saved language
+            document.addEventListener('DOMContentLoaded', function() {
+                const checkbox = document.getElementById('langToggle');
+                if (checkbox) {
+                    checkbox.addEventListener('change', switchLanguage);
+                    checkbox.checked = (currentLang === 'nl');
+                }
+                translatePage(currentLang);
+            });
+        })();
+    </script>
+
+</body>
+</html>
