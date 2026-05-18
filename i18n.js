@@ -12,7 +12,7 @@ const i18n = {
     /* Left Column - Personal Info */
     "personal.title": "Personal Info",
     "personal.location": "Helmond, Netherlands",
-    "personal.email": "juliuszkrajewski2009@gmail.com",
+    "personal.email": "95260@ter-aa.nl",
 
     /* Left Column - Languages */
     "languages.title": "Languages",
@@ -139,7 +139,7 @@ const i18n = {
     /* Left Column - Personal Info */
     "personal.title": "Persoonlijke Info",
     "personal.location": "Helmond, Nederland",
-    "personal.email": "juliuszkrajewski2009@gmail.com",
+    "personal.email": "95260@ter-aa.nl",
 
     /* Left Column - Languages */
     "languages.title": "Talen",
