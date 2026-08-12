@@ -522,6 +522,34 @@ a:hover {
 }
 
 /* ==============================
+   SUMMARY CTA & TEAM LINKS
+   ============================== */
+.summary-cta {
+    margin-top: 16px;
+}
+
+.cta-portfolio {
+    background: var(--accent);
+    border: 1px solid var(--accent);
+    color: var(--text-on-accent) !important;
+    font-weight: 600;
+    padding: 9px 22px;
+    font-size: 0.9rem;
+}
+
+.cta-portfolio:hover {
+    background: var(--accent-hover);
+    border-color: var(--accent-hover);
+    color: var(--text-on-accent) !important;
+}
+
+.team-links {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+/* ==============================
    LANGUAGE TOGGLE SWITCH
    ============================== */
 .lang-toggle-wrapper {
