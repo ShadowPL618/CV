@@ -22,19 +22,23 @@ const i18n = {
     "education.item1": "<strong>Software Engineering</strong> – Ter AA, Helmond <em>(2025–2028)</em>",
     "education.item2": "Tech Makers Certificate – <em>2025</em>",
     "education.item3": "Helmond DigiDebat – <em>2025</em>",
-    "education.item4": "Drone Team Co‑Pilot / 3D Designer / EBSY Engineer – <em>2026</em>",
-    "education.item5": "Energy Challenges – <em>2026</em>",
+    "education.item4": "Drone Challenge 2026 — 1st Place, Ter AA Representative",
+    "education.item5": "International Energy Challenge — Participant (Avans / Ter AA), <em>2026</em>",
 
     /* Left Column - Key Highlights */
     "highlights.title": "Key Highlights",
-    "highlights.item1": "Stadstuin Volunteer",
+    "highlights.item1": "Drone Challenge 2026 — 1st Place (1 of 3 selected college‑wide)",
+    "highlights.item2": "International Energy Challenge — Participant (Avans / Ter AA)",
+    "highlights.item3": "40+ hrs community-driven technical work — Stadstuin Helmond",
+    "highlights.item4": "Spelbrekers — Ter AA Representative",
 
     /* Right Column - Summary */
     "summary.title": "Summary",
     "summary.content":
-      "Multilingual Software Engineering Student with a focus on Web Development and Embedded Systems. I have a proven track record in technical problem‑solving through high‑stakes competitions and community‑driven projects. Passionate about building functional, user‑centric applications and optimising hardware‑software integration.\
-      \
-      On a personal note, I pride myself on being a punctual and focused professional who thrives in collaborative team environments. I bring a creative approach to technical challenges and maintain a disciplined, results-oriented work ethic.",
+      "Multilingual Software Engineering Student and Full‑Stack Web Developer specialising in Web Development, Embedded Systems, and Application Programming. Currently seeking internships and collaborative projects that turn ideas into real results.",
+    "summary.achievements":
+      "One of only three students selected from the entire Ter AA Techniek &amp; ICT college, I represented the school at the 5th edition Drone Challenge and secured <strong>1st Place</strong> as Main 3D Designer &amp; Embedded Systems Engineer. I also competed in the International Energy Challenge (Avans / Ter AA) and contributed 40+ hours of community‑driven technical work at Stadstuin Helmond. Currently expanding my expertise in JavaScript, C#, and Python.",
+    "cta.portfolio": "🌐 View My Full Portfolio",
 
     /* Technical Skills */
     "skills.title": "Technical Skills",
@@ -56,6 +60,7 @@ const i18n = {
 
     /* Embedded Systems group */
     "projects.ebsy": "🟩 Embedded Systems (EBSY)",
+"projects.cyd_esp32": "<strong>CYD ESP32 System Control</strong> — Real‑time PC hardware monitoring status screen that streams system resource analytics from a Windows host machine to an ESP32 Cheap Yellow Display (CYD) via serial connection.",
     "projects.ev_charging": "<strong>EV Charging System</strong> — Developed logic for a variable charging system, integrating hardware sensors with software control loops to optimise power delivery and user safety. Designed for the <a href=\"https://www.battpulse.com/\" target=\"_blank\" rel=\"noopener\">BattPulse</a> SolarSync EV Charger platform.",
     "projects.marine": "<strong>Marine Electrification</strong> — Drafted comprehensive electrical schematics for a boat motor conversion, focusing on high-voltage power distribution and component integration.",
     "projects.bms_tester": "<strong>BMS Tester Project</strong> — Engineered a diagnostic tool to monitor cell voltages and thermal data, ensuring battery pack longevity and operational safety.",
@@ -80,14 +85,19 @@ const i18n = {
     /* Tech Talent Team */
     "team.title": "Tech Talent Team",
     "team.content":
-      "Embedded Systems Engineering for the Ter AA Drone Team. Designed autonomous systems, created 3D‑printed parts, programmed robotic functions, and contributed to competition‑level challenges.",
+      "Selected to represent Ter AA at national and international technology competitions as part of the college's elite Tech Talent Team.",
+    "team.content2":
+      "Drone Team — Main 3D Designer & Embedded Systems Engineer and Co‑Pilot · Drone Challenge 2026 (1st Place) · International Energy Challenge (Avans / Ter AA).",
+    "team.visit": "🚁 Visit TechTalentTeam.nl",
+    "team.portfolio": "🌐 See the Full Drone Challenge Story",
 
     /* Interests */
     "interests.title": "Interests",
-    "interests.item1": "3D Design (Fusion 360)",
-    "interests.item2": "Drone Engineering",
-    "interests.item3": "Gaming",
-    "interests.item4": "Open‑Source",
+    "interests.item1": "Cycling",
+    "interests.item2": "Gaming",
+    "interests.item3": "History",
+    "interests.item4": "Music",
+    "interests.item5": "Swimming",
 
     /* Quote */
     "quote.text": "“I will find a way or make one.” — Hannibal Barca",
@@ -104,6 +114,12 @@ const i18n = {
     "skill.git": "Git",
     "skill.github": "GitHub",
     "skill.mysqlwb": "MySQL Workbench",
+"skill.fusion": "Autodesk Fusion",
+    "skill.visualstudio": "Visual Studio",
+    "skill.arduino": "Arduino",
+    "skill.llm": "LLM/AI Optimization (LLMO/AIO)",
+    "skills.SEO": "SEO",
+    "skills.SEO": "SEO",
     "skill.fusion360": "Fusion 360",
     "skill.vscode": "VS Code",
 
@@ -115,6 +131,7 @@ const i18n = {
     "projects.tech.js": "JavaScript",
     "projects.tech.cpp": "C++",
     "projects.tech.arduino": "Arduino",
+"projects.tech.esp32": "ESP32",
     "projects.tech.sensor": "Sensor Integration",
     "projects.tech.control": "Control Loops",
     "projects.tech.schematics": "Electrical Schematics",
@@ -149,19 +166,23 @@ const i18n = {
     "education.item1": "<strong>Software Engineering</strong> – Ter AA, Helmond <em>(2025–2028)</em>",
     "education.item2": "Tech Makers Certificaat – <em>2025</em>",
     "education.item3": "Helmond DigiDebat – <em>2025</em>",
-    "education.item4": "Drone Team Co‑Piloot / 3D Ontwerper / EBSY Engineer – <em>2026</em>",
-    "education.item5": "Energy Challenges – <em>2026</em>",
+    "education.item4": "Drone Challenge 2026 — 1e plaats, Ter AA Vertegenwoordiger",
+    "education.item5": "International Energy Challenge — Deelnemer (Avans / Ter AA), <em>2026</em>",
 
     /* Left Column - Key Highlights */
     "highlights.title": "Hoogtepunten",
-    "highlights.item1": "Stadstuin Vrijwilliger",
+    "highlights.item1": "Drone Challenge 2026 — 1e plaats (1 van 3 geselecteerd schoolbreed)",
+    "highlights.item2": "International Energy Challenge — Deelnemer (Avans / Ter AA)",
+    "highlights.item3": "40+ uur community-gedreven technisch werk — Stadstuin Helmond",
+    "highlights.item4": "Spelbrekers — Ter AA Vertegenwoordiger",
 
     /* Right Column - Summary */
     "summary.title": "Samenvatting",
     "summary.content":
-      "Meertalige Software Engineering student met een focus op Webontwikkeling en Embedded Systems. Ik heb een bewezen staat van dienst in technische probleemoplossing via competities en community-gedreven projecten. Gepassioneerd door het bouwen van functionele, gebruikersgerichte applicaties en het optimaliseren van hardware-software integratie.\
-      \
-      Persoonlijk ben ik een punctuele en gefocuste professional die floreert in samenwerkende teamomgevingen. Ik breng een creatieve benadering van technische uitdagingen en handhaaf een gedisciplineerde, resultaatgerichte werkethiek.",
+      "Meertalige Software Engineering student en Full‑Stack Web Developer, gespecialiseerd in Webontwikkeling, Embedded Systems en Application Programming. Momenteel op zoek naar stages en samenwerkingsprojecten die ideeën omzetten in echte resultaten.",
+    "summary.achievements":
+      "Als een van slechts drie studenten geselecteerd uit het hele Ter AA Techniek &amp; ICT-college vertegenwoordigde ik de school bij de 5e editie van de Drone Challenge en behaalde <strong>1e plaats</strong> als hoofd 3D-ontwerper &amp; Embedded Systems Engineer. Ik nam ook deel aan de International Energy Challenge (Avans / Ter AA) en leverde 40+ uur community-gedreven technisch werk bij Stadstuin Helmond. Momenteel breid ik mijn expertise uit in JavaScript, C# en Python.",
+    "cta.portfolio": "🌐 Bekijk Mijn Volledige Portfolio",
 
     /* Technical Skills */
     "skills.title": "Technische Vaardigheden",
@@ -183,6 +204,7 @@ const i18n = {
 
     /* Embedded Systems group */
     "projects.ebsy": "🟩 Embedded Systems (EBSY)",
+"projects.cyd_esp32": "<strong>CYD ESP32 Systeembesturing</strong> — Real‑time pc‑hardwaremonitoring‑statusscherm dat systeembrongegevens van een Windows‑hostmachine naar een ESP32 Cheap Yellow Display (CYD) streamt via een seriële verbinding.",
     "projects.ev_charging": "<strong>EV Laadsysteem</strong> — Ontwikkelde logica voor een variabel laadsysteem, waarbij hardwaresensoren worden geïntegreerd met software-regellussen om de stroomtoevoer en gebruikersveiligheid te optimaliseren. Ontworpen voor het <a href=\"https://www.battpulse.com/\" target=\"_blank\" rel=\"noopener\">BattPulse</a> SolarSync EV Charger platform.",
     "projects.marine": "<strong>Marine Elektrificatie</strong> — Opgestelde uitgebreide elektrische schema's voor een bootmotorconversie, gericht op hoogspanningsstroomverdeling en componentintegratie.",
     "projects.bms_tester": "<strong>BMS Tester Project</strong> — Ontworpen een diagnostische tool om celspanningen en thermische gegevens te monitoren, ter waarborging van de levensduur en operationele veiligheid van accupakketten.",
@@ -207,14 +229,19 @@ const i18n = {
     /* Tech Talent Team */
     "team.title": "Tech Talent Team",
     "team.content":
-      "Embedded Systems Engineering voor het Ter AA Drone Team. Ontwierp autonome systemen, creëerde 3D-geprinte onderdelen, programmeerde robotfuncties en droeg bij aan uitdagingen op competitieniveau.",
+      "Geselecteerd om Ter AA te vertegenwoordigen bij nationale en internationale technologiecompetities als onderdeel van het elite Tech Talent Team van de hogeschool.",
+    "team.content2":
+      "Drone Team — Hoofd 3D-ontwerper & Embedded Systems Engineer en Co‑Piloot · Drone Challenge 2026 (1e plaats) · International Energy Challenge (Avans / Ter AA).",
+    "team.visit": "🚁 Bezoek TechTalentTeam.nl",
+    "team.portfolio": "🌐 Bekijk het Volledige Drone Challenge Verhaal",
 
     /* Interests */
     "interests.title": "Interesses",
-    "interests.item1": "3D Ontwerp (Fusion 360)",
-    "interests.item2": "Drone Techniek",
-    "interests.item3": "Gamen",
-    "interests.item4": "Open‑Source",
+    "interests.item1": "Fietsen",
+    "interests.item2": "Gamen",
+    "interests.item3": "Geschiedenis",
+    "interests.item4": "Muziek",
+    "interests.item5": "Zwemmen",
 
     /* Quote */
     "quote.text": "“Ik zal een weg vinden of er een maken.” — Hannibal Barca",
@@ -230,6 +257,11 @@ const i18n = {
     "skill.cpp": "C++",
     "skill.git": "Git",
     "skill.github": "GitHub",
+"skill.fusion": "Autodesk Fusion",
+    "skill.visualstudio": "Visual Studio",
+    "skill.arduino": "Arduino",
+    "skill.llm": "LLM/AI Optimalisatie (LLMO/AIO)",
+    "skills.SEO": "SEO",
     "skill.mysqlwb": "MySQL Workbench",
     "skill.fusion360": "Fusion 360",
     "skill.vscode": "VS Code",
@@ -242,6 +274,7 @@ const i18n = {
     "projects.tech.js": "JavaScript",
     "projects.tech.cpp": "C++",
     "projects.tech.arduino": "Arduino",
+"projects.tech.esp32": "ESP32",
     "projects.tech.sensor": "Sensor Integratie",
     "projects.tech.control": "Regellussen",
     "projects.tech.schematics": "Elektrische Schema's",
